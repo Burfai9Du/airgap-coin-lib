@@ -1,8 +1,7 @@
 import BigNumber from 'bignumber.js'
 import { TestProtocolSpec } from '../implementations'
 import { TezosProtocolStub } from '../stubs/tezos.stub'
-import { DeserializedSyncProtocol, SignedTransaction } from '../../../lib'
-import { TezosProtocol } from '../../../lib/protocols/TezosProtocol'
+import { TezosProtocol } from '../../../lib/'
 
 // Test Mnemonic from using Ledger, 44'/1729'/0'/0'
 // leopard crouch simple blind castle they elder enact slow rate mad blanket saddle tail silk fury quarter obscure interest exact veteran volcano fabric cherry
@@ -16,14 +15,12 @@ export class TezosTestProtocolSpec extends TestProtocolSpec {
     privateKey:
       '2f243e474992bb96b49b2fa7b2c1cba7a804257f0cf13dceb640cf3210d54838cdbc0c3449784bd53907c3c7a06060cf12087e492a7b937f044c6a73b522a234',
     publicKey: 'cdbc0c3449784bd53907c3c7a06060cf12087e492a7b937f044c6a73b522a234',
-    addresses: ['tz1YvE7Sfo92ueEPEdZceNWd5MWNeMNSt16L'],
-    tx: {
-      amount: new BigNumber('1000000'),
-      fee: new BigNumber('1420')
-    }
+    addresses: ['tz1YvE7Sfo92ueEPEdZceNWd5MWNeMNSt16L']
   }
   txs = [
     {
+      amount: new BigNumber('1000000'),
+      fee: new BigNumber('1420'),
       to: ['tz1YvE7Sfo92ueEPEdZceNWd5MWNeMNSt16L'],
       from: ['tz1YvE7Sfo92ueEPEdZceNWd5MWNeMNSt16L'],
       unsignedTx: {
