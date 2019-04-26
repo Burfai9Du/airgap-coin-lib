@@ -75,7 +75,7 @@ export class BitcoinProtocol implements ICoinProtocol {
   }
 
   getPublicKeyFromHexSecret(secret: string, derivationPath: string): string {
-    const bitcoinNode = bitcoinJS.HDNode.fromSeedHex(secret, this.network)
+    const bitcoinNode = this.bitcoinJSLib.HDNode.fromSeedHex(secret, this.network)
     return bitcoinNode
       .derivePath(derivationPath)
       .neutered()
@@ -83,12 +83,12 @@ export class BitcoinProtocol implements ICoinProtocol {
   }
 
   getPrivateKeyFromHexSecret(secret: string, derivationPath: string): Buffer {
-    const bitcoinNode = bitcoinJS.HDNode.fromSeedHex(secret, this.network)
+    const bitcoinNode = this.bitcoinJSLib.HDNode.fromSeedHex(secret, this.network)
     return bitcoinNode.derivePath(derivationPath).keyPair.d.toBuffer(32)
   }
 
   getExtendedPrivateKeyFromHexSecret(secret: string, derivationPath: string): string {
-    const bitcoinNode = bitcoinJS.HDNode.fromSeedHex(secret, this.network)
+    const bitcoinNode = this.bitcoinJSLib.HDNode.fromSeedHex(secret, this.network)
     return bitcoinNode.derivePath(derivationPath).toBase58()
   }
 
