@@ -11,9 +11,9 @@ const expect: Chai.ExpectStatic = chai.expect
 const testData = [
   {
     message: {
-      id: 'U9HkbF1XYn',
+      id: 'TuNhidUG9E',
       type: 4,
-      protocol: 'xtz',
+      protocol: 'ae',
       payload: {
         publicKey: '3874b66ba5d9649082526b39260626796ec2a7364d07cc9bc44b7ca62414166b',
         derivationPath: 'm/44h/457h/0h/0h/0h',
@@ -21,14 +21,14 @@ const testData = [
       }
     },
     result: [
-      '2mXFjLsehbg348iPPKKexLjckDyqNP716QMN3YiDCLyT6qaiGqMRa4b2UCVhwTNVcBXqrxSniLGT1gLjRnhpSvVktQkZoJ43xhnGUq4wxYeUxtVpEt4qJxz7Qs7YbFGsDtogDVFxRoLQNcfj2GHBKAWc4DbY8a3wnC'
+      'QEBGNJUDkpZevtiV5ZYBid6PYVsoy27T7LczQGovTxNuCcQ8syCANuaGEwUquBeWXS9pwRpirsT8GwXf7TD3s27ZyXDg8oR6kcE6Vbg1PNL5YSqvKggKCqWf26pSJTaygpnp7TBJZjaoUQFw3DqYDiwMkt9m8pQs'
     ]
   },
   {
     message: {
-      id: 'Vae4TmnNXh',
+      id: 'jrH6G6j1L9',
       type: 4,
-      protocol: 'xtz',
+      protocol: 'ae',
       payload: {
         publicKey: '3874b66ba5d9649082526b39260626796ec2a7364d07cc9bc44b7ca62414166b',
         derivationPath: 'm/44h/457h/0h/0h/0h',
@@ -36,16 +36,16 @@ const testData = [
       }
     },
     result: [
-      'FmwWgLpsgsoHhx3yFqi3UtZBRWBY9Eb9DYQQrcndaMfusA3FQAZqHssNu2Dg1k6AUewop6DKWioXkXwRx7veC',
-      'FmwWgLpsoou3sumYEDppbngV8RumTnCHpMs17DneRpo6tmmuBXmTWg2qGo1wc68u8AdzPk5CQyb8E5PR64868',
-      'DoXwU3bDgPDF4cXWycSXWBtrJyHYa'
+      'FmwWgLpsgsoHhvzX8RpZCLuadybt82ZomtD4rAxcnyQ9dCyLJv4pv1KRk95LPMonSYnBFJG9YX8uWTXe3jccy',
+      'FmwWgLpsoou4XDEDjKacXQFNaYwYvQtNUHdC4u4TJGsVhaswmHVWQLD7NjL4jbq8XwxJcqJLRJP95JvoLPSEN',
+      '3tRVFxw8NhtU7vUNAijpfZopmi4a'
     ]
   },
   {
     message: {
-      id: 'v80rVBtozK',
+      id: 'FIacMdP7V7',
       type: 4,
-      protocol: 'xtz',
+      protocol: 'btc',
       payload: {
         publicKey: 'xpub6C8QAa1sHBz38wamg7f1MaF3hrGy9PbASdZ9agpYDYS8DQnYDdhQN458iVQBWpVbCgadtg65E4xLpjPoV2uxTiNdf3PnziySrWnoCauG2PN',
         derivationPath: "m/44'/0'/0'",
@@ -53,14 +53,14 @@ const testData = [
       }
     },
     result: [
-      '66ds3Rvy92D8gFdA3j42UZD42SeAm5MyjXLCnKva8rHgq74gK7jAtMVJdx6ayzVmEcnPUeeFYPmyW5aevxAr7SvRRfDFoKkJJukupcZfDeuQrodzPjMNKXXcey2wqRvA3X2m1PPXAZLnpjrLFGHioFNcKhE52BHDEUdZ94g3UBnWT3KBUcxC1vaK1beETtStWrynEviFBfhTS93S4R2Bok4'
+      '66ds3Rvy92D8gFd9dpatACJrYj3goYAhEZkY6NoX4AAZfetmZ95reAnhpAgnEM4D9JsxXdw3DwfX9vuBQPoWAqgMVaZZaFDrPCsHprUNdNXLo3u8rQhqTdXCF76JvhPVXWcnJDqGHZdbB7DEoQB4hRnyy7QQUmATgzJke4oT1yLBKCXvMFM2CCUjQ6Keddjxpgr8LhZRiNjpn3duWEnUME9'
     ]
   },
   {
     message: {
-      id: '41OnmrBZfp',
+      id: 'RS4jrBosji',
       type: 4,
-      protocol: 'xtz',
+      protocol: 'btc',
       payload: {
         publicKey: 'xpub6C8QAa1sHBz38wamg7f1MaF3hrGy9PbASdZ9agpYDYS8DQnYDdhQN458iVQBWpVbCgadtg65E4xLpjPoV2uxTiNdf3PnziySrWnoCauG2PN',
         derivationPath: "m/44'/0'/0'",
@@ -68,16 +68,16 @@ const testData = [
       }
     },
     result: [
-      'FmwWgLpsgsoHifNYEuL33io5axmAxFs6KFYwnAhQD3uKxB3TsJ28BuB2Fk7YcKzngdx8EKjLKEMQ8HZoyTyPL',
+      'FmwWgLpsgsoHifNYEuL33YBzszvnwNPjnnPnycD97b27fTSCjbqe8eGQP11V6y3nHmeKBhPC3F8nYSHYvqgZV',
       'FmwWgLpsoou3xySMq2nfg3RczkmsLYtTqwoYHjhKcjvP7C4ijBUGzY9Fn5KahqvfthjdA4YxMbPhbQj2XJtdG',
-      'kojrhCZHPKEYxUoLPYbEASuwbTdSychmxswR2efjwF1k7WEQcUMX6qnDNJQujg4aN6SBDSU9iL2tLPvDTR'
+      'kojrhCZHPKEYxUoLPYbEASuwbTdSychmxswR2efjwF1k7WEQcUMX6qnDNJQujg4mSboMFrVk9rGCWuLsww'
     ]
   },
   {
     message: {
-      id: 'gK6aiOIA6M',
+      id: 'PUvatKiEI3',
       type: 4,
-      protocol: 'xtz',
+      protocol: 'cosmos',
       payload: {
         publicKey: '020c4a25d3a5526691c097eff7e9c44bcdd25ba982c7d6704e05eee88e83f61d61',
         derivationPath: "m/44'/118'/0'/0/0",
@@ -85,14 +85,14 @@ const testData = [
       }
     },
     result: [
-      '2mXFjLsehbg348iPPKKexLjbEPyYXCsAcRJ168Z6Du9igy35ac2vt8MuaML18inpAPzQJfa2ZjSkhVhmiCJvdF2im5RBmK6u59wW6YrHJfSG5vPyu1KwJKUGLFA7ARb896wQNHHa1HKLUf7hgKtMaU2HEK7gWtno29'
+      '3d11L5MFzJ49DMJjsoz8HA9Xx77Lyiuy1XDStrJo8gKjq52UK1KAi8GCYXMkKYZP8FgcczE98Z52SRPqcKHQhhgCTjeDxxaZUHzGUMcuHiDSaarZsQene5cXWp5n3fquPNET9oYbYAw2Fe2usasrTJu8ftLnLHA2yLTHZc'
     ]
   },
   {
     message: {
-      id: 'd8Y0RvaQHn',
+      id: 'h0uHpSM0fr',
       type: 4,
-      protocol: 'xtz',
+      protocol: 'cosmos',
       payload: {
         publicKey: '020c4a25d3a5526691c097eff7e9c44bcdd25ba982c7d6704e05eee88e83f61d61',
         derivationPath: "m/44'/118'/0'/0/0",
@@ -100,16 +100,16 @@ const testData = [
       }
     },
     result: [
-      'FmwWgLpsgsoHhx3yFqi3UtZBRWBY7JJWEDBtC5hheeZjKRAST6H8nVephRsU2SUj1kDhsis3tvnPsFfcQXxo5',
-      'FmwWgLpsoou3yNYUYxcBEwSbnK51uzia3CE2KHBvdT1iPNtux9e7tnjMoK8jpxNdQEpoXPKKij2fgGVvUqQEy',
-      'DoXwU3bDgPJLAQf9ys9tb6UXhTidU'
+      'FmwWgLpsgsoHi1EKe5NWKn2UY4bKY9BP8yryGj4gZjGGHC1bEToJfXTegybaVgFoxX5toXyhSD1nnzqEGyrKv',
+      'FmwWgLpsoou4Mw2p5npwqBjqcGmfNx96bofgKTkSGUK6x341GzznyzjykHHHuAjNAHNo1hK2FQbG4tE1L2Pgv',
+      'LFhi4Jim1CUyt2xKVS9nYYrKxqHLffXjn'
     ]
   },
   {
     message: {
-      id: '1az8tE9qC8',
+      id: '6g67VUX3rq',
       type: 4,
-      protocol: 'xtz',
+      protocol: 'eth',
       payload: {
         publicKey: '03d79f5ab62e51c7b2960a204e81714826867fa030b1cd74b6ec9931995f130795',
         derivationPath: "m/44'/60'/0'/0/0",
@@ -117,14 +117,14 @@ const testData = [
       }
     },
     result: [
-      'QEBGNJUDkpZevtitv8LPSLk2128gqemcrYjhpy4d5pj992qZRaEc1BPHppsapA5M67gexMrP4gbD1tPAULfB2xQhKUHJGQjjzXQ3Vnk9BSybw4h41PRXhq6xUbwwwsojCCdaVCHARv8GB9xNGmoZh98rhkXHWMEX'
+      'QEBGNJUDkpZevtisHzUmTQkS4QFehuPKq9nYbvMtGvr4vuJ5SKZY6vqHUAckZQd27uAEaAgF2pegxfbhQ4CvhuyzdQ2MnnSHUqPFrysmDqoBxpE3gXTMUfTTvEZ56qJyxQsjPKjeNBk3gdNjVsew5WhgTXZ1DYku'
     ]
   },
   {
     message: {
-      id: 'K0VY46x3P2',
+      id: '1lJ8EHyFgC',
       type: 4,
-      protocol: 'xtz',
+      protocol: 'eth',
       payload: {
         publicKey: '03d79f5ab62e51c7b2960a204e81714826867fa030b1cd74b6ec9931995f130795',
         derivationPath: "m/44'/60'/0'/0/0",
@@ -132,16 +132,16 @@ const testData = [
       }
     },
     result: [
-      'FmwWgLpsgsoHhvzX8RpZEfRPUEdSgcsCUbXQ2Ef2aYsVKf8FTij7iQY1n8xk1pFKsLicX2oA7TiqEufFv2cua',
-      'FmwWgLpsoou4bxfwm59Vh1xUjCZZJBZ7BCxx14rrgjCHYVXwSH4BWYK23TfpF96bYA1w5MaYKeVGMzDvuPdZ1',
-      '3tRVFxw8NhnyYZ9SabsKKHoqUdwR'
+      'FmwWgLpsgsoHhvzX8RpZEWGBYScu5vAPo7ufRYb447pzUgDYFohYurVQNFuqcHz3p5LzWmZCn1NfkyCG9WvgX',
+      'FmwWgLpsoou4bxfwm59Vh1xUjCZZJBZ7BCxx14rrgjCHYVXwSH4BWYK23TfpF96bYA1w5MaYKeVGMzB127Uxd',
+      '3tRVFxw8NhsyAxE8cizVpMgdKQan'
     ]
   },
   {
     message: {
-      id: 'EtbwZ7otsQ',
+      id: 'LP1sCbsmyT',
       type: 4,
-      protocol: 'xtz',
+      protocol: 'grs',
       payload: {
         publicKey: 'xpub6DFzZR4RHVHG3A16dwMZWYYXTwg5dxerVFtpQFTixfhidujP9XqAeWkGPaH8LhPGpm4Dv3WgpBcrjsqxqhzdr39ZgvTdQzQPjE48u8hxciJ',
         derivationPath: "m/44'/17'/0'",
@@ -149,14 +149,14 @@ const testData = [
       }
     },
     result: [
-      'PVttrMLstECaVRyZNtRLzC2CpcbwHE7g2iPm9BFNBLPpnMdn7BTSEJLw76u2smaYhSGCE2X5vUP7TAYQHCYpR436MKtByNSRGHWSxwJbTMcTCiv2bWeavZ6mzgY3hm6nTXZJqJSyw5ZSvvBhE119xSbDucsKmZJoBZy35H5Yu5bihdpVjStEyzs4eVEbKTShykraZB1nvSMYx7akCZMm4uXq'
+      'PVttrMLstECaVRyXyKXNzZuakmHEUVA4gTUUmJvHufvqhiRhXk4sDStFdLMPjty3JTKkgBDcdECfQVef6xhA3A1NYLSVDJebBCZba9hzzWjaHaMb3XNY47NKXPmgcTcq3oDnFKAEHhJJGTfRvGKiWzWyMjSDZ4BMaqh7SyHEijgR9Tz3DhiH4BH9UZ4XnmLqsK3YHqUqKfB3vGPEZkKzQTxS'
     ]
   },
   {
     message: {
-      id: 'BPMEYSXsXw',
+      id: '7shAOs6Xql',
       type: 4,
-      protocol: 'xtz',
+      protocol: 'grs',
       payload: {
         publicKey: 'xpub6DFzZR4RHVHG3A16dwMZWYYXTwg5dxerVFtpQFTixfhidujP9XqAeWkGPaH8LhPGpm4Dv3WgpBcrjsqxqhzdr39ZgvTdQzQPjE48u8hxciJ',
         derivationPath: "m/44'/17'/0'",
@@ -164,16 +164,16 @@ const testData = [
       }
     },
     result: [
-      'FmwWgLpsgsoHigRzNKDXHwvsYEKGNwJQ4sDRx2M8mzwdwRUYWTqXFX4jF4DCne7T34qADLMBWVhXqBqWqz66B',
+      'FmwWgLpsgsoHigRzNKDXHojNKTFfwwQoXXx8QzjnnuwkPJPUJuSEukd5eZKjZsjb5GBRdiV8n5rmNohSu261g',
       'FmwWgLpsoou6E9V8nXR5SdS8Tkt2jFBdJN5AfJJgP18WE3VjRZdyqQBY15mnwzYGB18pe6qm92PyrNfYWHznt',
-      'FmwWgLpsvk1BqMA3svDbNRFxoA6sTeFY1aE6xS2QnfigJhDk7UTNMK7YVrwjkvz3DSSHdA4uBPHTHdFC2NHSi'
+      'FmwWgLpsvk1BqMA3svDbNRFxoA6sTeFY1aE6xS2QnfigJhDk7UTNMK7YVrwjkvz3DSNHzpZj6ENAe2biRDdMg'
     ]
   },
   {
     message: {
-      id: 'ixWBIYCLQn',
+      id: 'wDxeoJzbC7',
       type: 4,
-      protocol: 'xtz',
+      protocol: 'polkadot',
       payload: {
         publicKey: '62af6bc3692698152918c618c9e9f995972ac299654d404998d6ec8055f6272c',
         derivationPath: "m/44'/354'/0'/0/0",
@@ -181,14 +181,14 @@ const testData = [
       }
     },
     result: [
-      '6GDUDKbtxw8oJvcGdDxxA2FRrdW93J4avRedD3BsLRouB8HphjX3BrQdsPWMR5V1gMY4wgTsBMNFWxuVeho4PkMtZWhgAHjwtEAcdfmhe1bigYfDfH3ZkrHeKJupgqp1KBFXhfAXCh59DmNWpoHimtBZBY2GiNK'
+      '3d11L5MFzJ49DMJpwGVHs7ZhFoVts5n32HV55r7X5rJbARYJNiSFis9cDch1M3qcwZypE69hPcYXo6wHNpZnXFSVVtdyHEJoqCFGVYsKP8bJ9G2AH7T4qWdeUUUgVUt3BjjfGfzsvHbncQG7RMK8MdtSqMyUautwpK6iSv'
     ]
   },
   {
     message: {
-      id: 'TZcLcVuQOE',
+      id: 'tZ4Df8w5hy',
       type: 4,
-      protocol: 'xtz',
+      protocol: 'polkadot',
       payload: {
         publicKey: '62af6bc3692698152918c618c9e9f995972ac299654d404998d6ec8055f6272c',
         derivationPath: "m/44'/354'/0'/0/0",
@@ -196,16 +196,16 @@ const testData = [
       }
     },
     result: [
-      'FmwWgLpsgsoHhuw511w4zSHbWy5MHsiXiK3GAX8bnTCazoSwpQaFWxHS2SbxQNKm7Yy1hB8GYQ5rxxQab5n2M',
-      'FmwWgLpsoou4bsQct2Qe4dxCY6hfZiue8AXRsb8iW1PsTrLo33wi28e6UXJ1rAiMyZkwjP13A7xmPv2SVkv3j',
-      'ekR2AcRtRjurtZvcMZpaSakkrB'
+      'FmwWgLpsgsoHi1EKe5NWQ96JzwqU7R9m2G4aL8U3BtgDom35cR2qVzTpiFY85bF8UXTRgqF8MATLbwMmoV6Pz',
+      'FmwWgLpsoou4bzo3SHb4uxDRij2HKk4Yi9JURsoxEHVCBZM2f9ZBkCnvDiMDTaPRHNNs5LGtp3wNVCkaCoCMZ',
+      'LFhi4Jim1CSucAQ2PiXGtBGbxB1VBdx6z'
     ]
   },
   {
     message: {
-      id: 'FSOIcpTXOK',
+      id: 'ypOgLVKMm8',
       type: 4,
-      protocol: 'xtz',
+      protocol: 'kusama',
       payload: {
         publicKey: 'dc17d447b04b542c082177e9e499db2f474a41e772e43f5f1fd3a8fc1e3b332a',
         derivationPath: "m/44'/434'/0'/0/0",
@@ -213,14 +213,14 @@ const testData = [
       }
     },
     result: [
-      '6GDUDKbtxw8oJvcGdDxxA2FRrdW93J4avf2A2VtFo8prdyUjsVxvrnioqZFhzokKiqojQoBzJK5bxkSFrTN1fj6az4Am2uxtA5Atyz4r6oz64LfY3J9KLcXQTzE9mQo8zgv7fLc9QoWBQEYG9jpcPgGjiFsJzny'
+      '8oWwx6VEgkDxDwkjbrDaKtqV8tKjGrr8Kb37xsNorGCMDqdNRiUkxGZ39x9MEAyMoUAfXJa4tU7CWbGyJM9jXkWyfY9afwu7WMw3MHCaLHSySEWrMaWbmw5SopAZ7EN1WKg2VX42tqXu99fKAc4wuxCbiM9ZBaBXMR4'
     ]
   },
   {
     message: {
-      id: '384ql15W9b',
+      id: 'DDcpocOwSp',
       type: 4,
-      protocol: 'xtz',
+      protocol: 'kusama',
       payload: {
         publicKey: 'dc17d447b04b542c082177e9e499db2f474a41e772e43f5f1fd3a8fc1e3b332a',
         derivationPath: "m/44'/434'/0'/0/0",
@@ -228,14 +228,14 @@ const testData = [
       }
     },
     result: [
-      'FmwWgLpsgsoHhuw511w4zSHbWy5MHsiXiK3GAXELpcdxe3rwQ5U7XpbPEMQDjt7AGCsJabmiUdjDDvi88mL9F',
-      'FmwWgLpsoou4XDDGKARaDgcNbHgAhCxozyU5HyXQgcXRALZGzuSFKTtnuQa4UWHvFRz4CACtBYVNF7BQ4k4HP',
-      'ekR2AcRtRj2aSSWDkVZzQRmfTh'
+      'FmwWgLpsgsoHhy7RPFbXqPdD3js4MjbYyoYYmnyVk9yeiHSz9mrRewfUW92nfkyC9HyhBekdJE8fEtRgYo5RH',
+      'FmwWgLpsoou443mZHh3U7onRPdLi1DHD3Qzs1n1QkkoJqkNLqZvbLkizJ2zMkz8TG7YgSm6pAojRV3QvRySu4',
+      'yn8ax9ANzLCdWCP522cauTjGDCupVi'
     ]
   },
   {
     message: {
-      id: 'MstTTbDRjZ',
+      id: 'IFdjGO2eKP',
       type: 4,
       protocol: 'xtz',
       payload: {
@@ -245,12 +245,12 @@ const testData = [
       }
     },
     result: [
-      '6GDUDKbtxw8oJvcGdDxxA2FRrdW93P8pFcMAqWAW2xXe1PDwpTMckdBSCFFQhDzRoFg7cJYPznsBwZBoKHT7kQ8tEDxpTJB7hDiS5P9otq8JPZcSP5MfCU9DP8emJ1gRRUHJtzMHCuMbwSPmLkWaLYe7hcxuiUh'
+      '6GDUDKbtxw8oJvcGdDxxA2FRrdW93P8pFcMAqWAW2xXe1PDwpTMckdBSCFFQhDzRoFg7cJYPznsBwZBoKHT7kQ8tEDxpTJB7hDiS5P9otq8JPZcSP5MfCU9DP8emJ1gRRUHJtzMHCuMbuuMBx8k1y8h7TZDv2yQ'
     ]
   },
   {
     message: {
-      id: 'ktEQfZyLXo',
+      id: 'EUD7whRc7n',
       type: 4,
       protocol: 'xtz',
       payload: {
@@ -261,13 +261,13 @@ const testData = [
     },
     result: [
       'FmwWgLpsgsoHhuw511w4zSHbWy5MHsiXiK5SWuQ9FXvpvBYaNbtg1asegx1ziRPw1SdH8bTkTNadiSWchByC4',
-      'FmwWgLpsoou4CZhkzT5BJTNpNvu3HsYYUtEhY7ijAzkrN1mtzH6SyPqmHXwCqdfSVxTKKgaT8KtW43KAfJsf1',
-      'ekR2AcRtRjM3ghv19EDCakCJ9h'
+      'FmwWgLpsoou4CZhkzT5BJTNpNvu3HsYYUtEhY7ijAzkrN1mtzH6SyPqmHXwCqdfSVxTKKgaT8KtW3iL8ZUszP',
+      'ekR2AcRtRjKqmnakY9149sJNpT'
     ]
   }
 ]
 
-describe.only(`Serializer V2, Message V1 deserialization`, async () => {
+describe(`Serializer V2, Message V1 deserialization`, async () => {
   testData.map((data) => {
     return it(`Protocol: ${data.message.protocol}, Id: ${data.message.id}, (full / chunked)`, async () => {
       const serializer: Serializer = new Serializer()
