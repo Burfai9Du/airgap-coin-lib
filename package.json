@@ -1,7 +1,7 @@
 {
-  "name": "airgap-coin-lib",
+  "name": "@airgap/coinlib-core",
   "version": "0.9.15-beta.0",
-  "description": "The airgap-coin-lib is a protocol agnostic library to prepare, sign and broadcast cryptocurrency transactions.",
+  "description": "The @airgap/coinlib-core is a protocol agnostic library to prepare, sign and broadcast cryptocurrency transactions.",
   "main": "dist/index.js",
   "unpkg": "dist/airgap-coin-lib.min.js",
   "types": "dist/index.d.ts",
