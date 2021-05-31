@@ -32,13 +32,13 @@ export abstract class MetadataV11StorageEntryType extends SCALEClass {
 
     let decoderMethod: DecoderMethod<MetadataV11StorageEntryType>
     switch (prefix) {
-      case 0:
+      case StorageEntryType.Plain:
         decoderMethod = MetadataV11StorageEntryPlain.decode
         break
-      case 1:
+      case StorageEntryType.Map:
         decoderMethod = MetadataV11StorageEntryMap.decode
         break
-      case 2:
+      case StorageEntryType.DoubleMap:
         decoderMethod = MetadataV11StorageEntryDoubleMap.decode
         break
       default:
@@ -147,7 +147,7 @@ export class MetadataV11StorageEntryDoubleMap extends MetadataV11StorageEntryTyp
     }
   }
 
-  protected readonly type = SCALEEnum.from(StorageEntryType.Map)
+  protected readonly type = SCALEEnum.from(StorageEntryType.DoubleMap)
   protected readonly _scaleFields = [this.hasher1, this.key1, this.key2, this.value, this.hasher2]
 
   private constructor(
