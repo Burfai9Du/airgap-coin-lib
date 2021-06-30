@@ -12,8 +12,7 @@
           "type": "string"
         },
         "transaction": {
-          "$ref": "#/definitions/IAirGapSignedTransaction",
-          "type": "string"
+          "$ref": "#/definitions/IAirGapSignedTransaction"
         }
       },
       "required": [
