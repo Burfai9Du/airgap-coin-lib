@@ -158,7 +158,7 @@ export class AstarTestProtocolSpec extends TestProtocolSpec {
           type: 'MAINNET',
           rpcUrl: '',
           blockExplorer: { blockExplorer: 'https://astar.subscan.io/' },
-          extras: { apiUrl: 'https://astar.subscan.io/api/scan', network: SubstrateNetwork.MOONBEAM }
+          extras: { apiUrl: 'https://astar.subscan.io/api/scan', network: SubstrateNetwork.ASTAR }
         },
         from: ['0x8925639D43eB0298E95FfEfC792E8d23b7d06cbD'],
         to: ['EEWyMLHgwtemr48spFNnS3U2XjaYswqAYAbadx2jr9ppp4X'],
@@ -177,7 +177,7 @@ export class AstarTestProtocolSpec extends TestProtocolSpec {
           type: 'MAINNET',
           rpcUrl: '',
           blockExplorer: { blockExplorer: 'https://astar.subscan.io/' },
-          extras: { apiUrl: 'https://astar.subscan.io/api/scan', network: SubstrateNetwork.MOONBEAM }
+          extras: { apiUrl: 'https://astar.subscan.io/api/scan', network: SubstrateNetwork.ASTAR }
         },
         from: ['0x8925639D43eB0298E95FfEfC792E8d23b7d06cbD'],
         to: ['0x944e005444aafFE1bC57C9869b51033b7a7630C1'],
@@ -201,7 +201,7 @@ export class AstarTestProtocolSpec extends TestProtocolSpec {
           type: 'MAINNET',
           rpcUrl: '',
           blockExplorer: { blockExplorer: 'https://astar.subscan.io/' },
-          extras: { apiUrl: 'https://astar.subscan.io/api/scan', network: SubstrateNetwork.MOONBEAM }
+          extras: { apiUrl: 'https://astar.subscan.io/api/scan', network: SubstrateNetwork.ASTAR }
         },
         from: ['WfjQDWqxwYBQRdZ6VZYxctAL9Y5ZNEYFawz166kMfQFUT3Z'],
         to: ['a7HAyjvVptLyhSZHpPPpubY2niSBhcHjEFnSvYCE81ZESbP'],
@@ -214,13 +214,13 @@ export class AstarTestProtocolSpec extends TestProtocolSpec {
         status: 'applied'
       },
       {
-        protocolIdentifier: 'moonbeam',
+        protocolIdentifier: 'astar',
         network: {
           name: 'Mainnet',
           type: 'MAINNET',
           rpcUrl: '',
           blockExplorer: { blockExplorer: 'https://astar.subscan.io/' },
-          extras: { apiUrl: 'https://astar.subscan.io/api/scan', network: SubstrateNetwork.MOONBEAM }
+          extras: { apiUrl: 'https://astar.subscan.io/api/scan', network: SubstrateNetwork.ASTAR }
         },
         from: ['WfjQDWqxwYBQRdZ6VZYxctAL9Y5ZNEYFawz166kMfQFUT3Z'],
         to: ['a7HAyjvVptLyhSZHpPPpubY2niSBhcHjEFnSvYCE81ZESbP'],
